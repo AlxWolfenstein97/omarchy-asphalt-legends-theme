@@ -16,12 +16,15 @@ of *Asphalt Legends* — **not affiliated with Gameloft** (see
 pulled and why `accent` is not a 1:1 cursor paste.
 
 <p align="center">
-  <img src="logo.png" alt="Asphalt Legends wordmark used for unlock / README" width="520" />
+  <img src="logo.png" alt="Asphalt Legends wordmark used for README / branding" width="520" />
 </p>
 
 ![Desktop preview](preview.png)
 
-![Unlock / Plymouth preview](preview-unlock.png)
+**Omarchy 4.6 lock note (RIP custom unlocks)**
+No, you’re not seeing ghosts in the terminal. On Omarchy 4.x through 4.5, these themes shipped custom unlock screens (logo/art and all), same era as the stock Omarchy theme unlocks. Omarchy 4.6 retired custom theme unlocks on both sides: the lock screen is now the Omarchy logo everywhere, tinted by your theme, on a theme-tinted background with theme-colored password fields.
+If you update these themes before updating Omarchy itself, an old unlock image may hang around like a cursed Hackerman leftover — it clears up once your box is updated. Stock themes keep theirs until the system package updates too.
+
 
 Also in this series:
 [HEV Suit](https://github.com/AlxWolfenstein97/omarchy-hev-suit-theme),
@@ -73,13 +76,16 @@ cp ~/.config/omarchy/themes/asphalt-legends/screensaver.txt ~/.config/omarchy/br
 
 Cycle wallpapers with `omarchy theme bg next`.
 
+
+**Background intros (4.5, now documented) + loops (4.6)**
+Every wallpaper has a matching intro clip in `backgrounds/intros/<wallpaper-stem>.mp4` (same filename as the wallpaper). Intros are a 4.5 Omarchy feature: in 4.5 they played on theme switch; in 4.6 they also play when switching wallpapers within the same theme. Loops are a 4.6 option — optional looping video wallpapers go in `backgrounds/loops/` (none bundled here by default, unless noted later).
+*Taste note:* I run these themes daily anyway, so intros were a good two-birds-one-stone excuse to actually use the feature. They were stitched together with a small ffmpeg/scripted generator pass. I’m mostly blind, so they look cool to me — but “mostly blind person + video generation” means a well-sighted person might fairly call them trash. If that’s you: fork/retune, swap in your own, or just turn intros off (`omarchy theme bg intro disable`).
 ## What’s in the pack
 
 | Asset | Role |
 |-------|------|
 | `colors.toml` | Palette (the real theme) |
 | `backgrounds/` | Wallpapers |
-| `unlock.png` / `preview-unlock.png` | Plymouth unlock + picker mockup |
 | `preview.png` | Theme switcher preview |
 | `icon.txt` / `logo.txt` (+ `about.txt` / `screensaver.txt`) | About & screensaver **ASCII** branding |
 | `icon.png` / `logo.png` | Same marks as images (README + optional “Set From Image”) |
@@ -111,8 +117,6 @@ Screensaver / logo ASCII follows the current site wordmark proportions —
 About / icon is the funky AL shield alone (same silhouette as `icon.png`).
 
 ### Unlock
-
-Appearance → Unlock → pick this theme (`unlock.png` / `preview-unlock.png`).
 
 ## Extend further with plugins
 
@@ -270,13 +274,6 @@ the main `accent` fill so selections / highlights stay readable at a glance.
    **key art** (`backgrounds/3-bridge-keyart.jpg`, same composition as the
    in-game loading screen, no player-ID / ratings chrome). Coastal ram stays
    as `#4`. Freecam race shots skipped — Asphalt watermarks the freecam view.
-6. **Unlock mock** — `preview-unlock.png` regenerated the usual Omarchy way:
-   `background` + `foreground` Plymouth assets composited with site
-   `unlock.png` (pass field is foreground, not accent — matches real
-   `omarchy-plymouth-set`).
-
-Race freecam is a no-go for walls while the watermark is there; menu / loading
-/ official CDN art is the clean lane.
 
 ## Taste
 
@@ -292,7 +289,7 @@ guilt. (Console font sizing for low vision lives in
   sponsored by Gameloft.** Just public pixels arranged into an Omarchy theme —
   no money, no official product.
 - Official site wordmark ([asphaltlegends.com](https://asphaltlegends.com/))
-  supplies `unlock.png` / `logo.png` / Plymouth preview.
+  supplies `logo.png` / branding assets.
 - Loading key art wall from the official site CDN
   (`Banner_Key_Art_Shadow` on `asphalt9.assets.gameloft.com`).
 - Palette refine sampled from local in-game Settings / Gameloft Connect UI
