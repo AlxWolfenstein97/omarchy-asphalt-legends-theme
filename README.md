@@ -21,61 +21,37 @@ pulled and why `accent` is not a 1:1 cursor paste.
 
 ![Desktop preview](preview.png)
 
-**Omarchy 4.6 lock note (RIP custom unlocks)**
-No, you’re not seeing ghosts in the terminal. On Omarchy 4.x through 4.5, these themes shipped custom unlock screens (logo/art and all), same era as the stock Omarchy theme unlocks. Omarchy 4.6 retired custom theme unlocks on both sides: the lock screen is now the Omarchy logo everywhere, tinted by your theme, on a theme-tinted background with theme-colored password fields.
-If you update these themes before updating Omarchy itself, an old unlock image may hang around like a cursed Hackerman leftover — it clears up once your box is updated. Stock themes keep theirs until the system package updates too.
-
-
-Also in this series:
-[HEV Suit](https://github.com/AlxWolfenstein97/omarchy-hev-suit-theme),
-[Operation Galuga](https://github.com/AlxWolfenstein97/omarchy-operation-galuga-theme),
-[Counter-Strike](https://github.com/AlxWolfenstein97/omarchy-counter-strike-theme),
-[Cyber Shadow](https://github.com/AlxWolfenstein97/omarchy-cyber-shadow-theme),
-[Doom 2016](https://github.com/AlxWolfenstein97/omarchy-doom-2016-theme),
-[Doom Eternal](https://github.com/AlxWolfenstein97/omarchy-doom-eternal-theme),
-[Half-Life Caged](https://github.com/AlxWolfenstein97/omarchy-half-life-caged-theme),
-[Killer Instinct](https://github.com/AlxWolfenstein97/omarchy-killer-instinct-theme),
-[Metal Gear Rising](https://github.com/AlxWolfenstein97/omarchy-metal-gear-rising-theme),
-[Stanley Parable](https://github.com/AlxWolfenstein97/omarchy-stanley-parable-theme),
-[Street Fighter 6](https://github.com/AlxWolfenstein97/omarchy-street-fighter-6-theme),
-[Terminator 2D: NO FATE](https://github.com/AlxWolfenstein97/omarchy-terminator-2d-no-fate-theme),
-and
-[Ultra Street Fighter IV](https://github.com/AlxWolfenstein97/omarchy-ultra-street-fighter-iv-theme).
-
 ## Install
+
+It's in Omarchy's [theme gallery](https://omarchy.org/themes/). Open the Omarchy menu (`Super + Alt + Space`), pick **Install > Style >
+Theme** and paste this address:
+
+```
+https://github.com/AlxWolfenstein97/omarchy-asphalt-legends-theme
+```
+
+Or paste this into a terminal:
 
 ```bash
 omarchy theme install https://github.com/AlxWolfenstein97/omarchy-asphalt-legends-theme.git
-# optional — About + screensaver ASCII for this theme (skippable; see Branding)
-cp ~/.config/omarchy/themes/asphalt-legends/about.txt ~/.config/omarchy/branding/about.txt
-cp ~/.config/omarchy/themes/asphalt-legends/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
 ```
 
-That clones **and** applies the theme (`omarchy-theme-set` runs inside
-`theme install`). Do **not** follow with another `omarchy theme set` — a second
-set skips the first wallpaper and just wastes a switch.
+Either way the theme is switched on straight away. Don't run
+`omarchy theme set` after it: a second switch skips the first wallpaper.
 
-Or clone into place (then you *do* need an explicit set):
+Coming back to it later? Pick **Asphalt Legends** in **Appearance > Theme**.
 
-```bash
-git clone https://github.com/AlxWolfenstein97/omarchy-asphalt-legends-theme.git ~/.config/omarchy/themes/asphalt-legends
-omarchy theme set "Asphalt Legends"
-# optional branding — same as above
-cp ~/.config/omarchy/themes/asphalt-legends/about.txt ~/.config/omarchy/branding/about.txt
-cp ~/.config/omarchy/themes/asphalt-legends/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
-```
+## Wallpapers
 
-Already installed and just switching back later:
+7 wallpapers come with the theme. Flip through them with
+**Appearance > Background**, or `omarchy theme bg next`.
 
-```bash
-omarchy theme set "Asphalt Legends"
-# optional — re-apply this theme’s About / screensaver marks
-cp ~/.config/omarchy/themes/asphalt-legends/about.txt ~/.config/omarchy/branding/about.txt
-cp ~/.config/omarchy/themes/asphalt-legends/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
-```
-
-Cycle wallpapers with `omarchy theme bg next`.
-
+Each wallpaper starts with a short intro clip that rises out of the theme's
+colors and settles on the picture, and the first one also has a slow loop.
+They were made with a small scripted generator. I'm mostly blind, so they look
+cool to me, but a well-sighted person might fairly call them trash. If that's
+you: swap in your own, or turn intros off with
+`omarchy theme bg intro disable`.
 
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
@@ -83,57 +59,89 @@ ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
 for anyone who'd rather have plain colors that match the theme. It stays
 completely still: no intro, no loop.
 
-**Background intros (4.5, now documented) + loops (4.6)**
-Every wallpaper except the wordmark has a matching intro clip in `backgrounds/intros/<wallpaper-stem>.mp4` (same filename as the wallpaper). Intros are a 4.5 Omarchy feature: in 4.5 they played on theme switch; in 4.6 they also play when switching wallpapers within the same theme. Loops are a 4.6 option — optional looping video wallpapers go in `backgrounds/loops/` (a subtle loop is bundled for the first wallpaper by default).
-*Taste note:* I run these themes daily anyway, so intros were a good two-birds-one-stone excuse to actually use the feature. They were stitched together with a small ffmpeg/scripted generator pass. I’m mostly blind, so they look cool to me — but “mostly blind person + video generation” means a well-sighted person might fairly call them trash. If that’s you: fork/retune, swap in your own, or just turn intros off (`omarchy theme bg intro disable`). Same goes for the bundled loop.
-## What’s in the pack
+## About and screensaver art (optional)
 
-| Asset | Role |
-|-------|------|
-| `colors.toml` | Palette (the real theme) |
-| `backgrounds/` | Wallpapers |
-| `preview.png` | Theme switcher preview |
-| `icon.txt` / `logo.txt` (+ `about.txt` / `screensaver.txt`) | About & screensaver **ASCII** branding |
-| `icon.png` / `logo.png` | Same marks as images (README + optional “Set From Image”) |
+Omarchy's About screen and screensaver can show this theme's own text art. To
+use it, paste:
 
-### Branding (About / screensaver)
+```bash
+cp ~/.config/omarchy/themes/asphalt-legends/about.txt ~/.config/omarchy/branding/about.txt
+cp ~/.config/omarchy/themes/asphalt-legends/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+```
 
-**Optional.** Omarchy’s About screen and screensaver read from
-`~/.config/omarchy/branding/`. Shipping per-theme `.txt` marks isn’t original —
-other Omarchy 3.x themes did it — but it’s the fast path if you want *this*
-pack’s wordmark on idle and on About without hunting files.
+Skip this if you already have your own art in `~/.config/omarchy/branding/`,
+or back it up first: that folder is really meant for *your* marks, and
+there's no need to bring mine. Run the two lines again whenever you come back
+to this theme. You can also change the text by hand in **Appearance >
+Branding > About** (or **Screensaver**) **> Edit Text**.
 
-**Prefer the `.txt` files** and the `cp` lines in [Install](#install). That’s
-what you’re meant to see. Editing the text also works (Appearance → Branding →
-About / Screensaver → Edit Text).
+The `logo.png` and `icon.png` files are the same marks as pictures, for this
+page and for **Set From Image**. In my experience Omarchy's picture-to-text
+step is a bit finicky with color and boxes, so the text files are the good
+path.
 
-**Skip the `cp` if you already have custom logos / screensaver art you care
-about** — or back those up first. The branding slot is really meant for *your*
-marks (put personal art somewhere easy to reach). The Appearance file picker works,
-but drilling into `~/.config/omarchy/themes/...` is slow busywork for something
-optional. Don’t feel obliged to bring mine.
+## Make the rest of the desktop match
 
-The `.png` versions are here for the README and for a quick
-Appearance → Branding → About → **Set From Image** try. In my experience
-Omarchy’s image→ASCII path is a bit thinicky on color and boxing, so don’t
-expect magic from the PNGs — the hand text is the good path.
+The theme already colors everything Omarchy themes. These plugins of mine
+carry the same colors further, and they work with every theme, not just this
+one. They're optional and don't need each other: pick what you want.
 
-Screensaver / logo ASCII follows the current site wordmark proportions —
-**ASPHALT** over **LEGENDS**, with the AL shield on the right (no empty lines).
-About / icon is the funky AL shield alone (same silhouette as `icon.png`).
+| Plugin | What it themes |
+|--------|----------------|
+| **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK apps: Papers, GNOME Disks, BleachBit, LibreOffice's toolbars |
+| **[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice)** | LibreOffice's page: paper, text, links and marks |
+| **[OmaWeb](https://github.com/AlxWolfenstein97/omaweb)** | Websites, in Google Chrome, Chromium, Brave and Edge |
+| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | The mouse pointer |
+| **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio (install OBS first) |
+| **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud's in-game overlay (install Gaming Tools first) |
+| **[OmaVT](https://github.com/AlxWolfenstein97/omavt)** | The text console |
+| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | The Limine boot menu (Limine machines only) |
 
-## Extend further with plugins
+[OmaMenu](https://github.com/AlxWolfenstein97/omamenu) isn't about colors: it makes long names in the menu
+scroll so you can read them.
 
-This repo is **palette + assets** on purpose. Omarchy already
-color-coordinates the shell, terminals and editor from `colors.toml`. The
-plugins below push that as far as it can reasonably go. They're optional
-extenders, not theme baggage: the theme works without them, and they work with
-every theme, not just this one.
+**All of them at once.** Leave out any line you don't want. `--yes` skips the
+questions, and your password may be asked once:
 
-They don't depend on each other. Pick what you want, or run the whole
-enchilada if you want the desktop to feel like yours.
+```bash
+omarchy plugin add https://github.com/AlxWolfenstein97/chroma.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omaoffice.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omacursor.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omaobs.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omahud.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
+# Limine machines only: older installs, BIOS machines, Intel Macs and some
+# installs alongside Windows (`omarchy boot backend` tells you). A new UEFI
+# install usually boots systemd-boot, which has no menu colors to theme:
+# omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
+~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
+# Websites:
+omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
+~/.config/omarchy/plugins/io.github.alxwolfenstein97.omaweb/install.sh --yes
+```
 
-### Why these even exist
+**All of them gone again**, with only the packages they installed removed:
+
+```bash
+~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/wipe-all-family.sh
+~/.config/omarchy/plugins/io.github.alxwolfenstein97.omaweb/uninstall.sh --yes
+```
+
+Each plugin's README covers installing and removing it on its own.
+
+Other people's plugins that already do the job, gladly:
+
+- **[Omacord](https://github.com/ASwenia/omacord):** Vesktop / Vencord
+  Discord follows Omarchy themes live.
+- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync):**
+  the Steam client follows Omarchy themes live.
+- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
+  that lets an AI agent switch themes, arrange windows and take screenshots,
+  which is how this theme gets checked and shot.
+
+Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/).
+
+## Why the plugins exist
 
 Asphalt Legends landed well *inside* Omarchy’s usual theming system — which is
 exactly what made me look back at how I’d done things on **Archinstall +
@@ -161,82 +169,58 @@ colors — you *can* touch everything. That’s how you get thousands of plugins
 in a month: AI and a powerful shell. I picked up a thing or five for whatever
 Arch (or car) experiment comes next, if ever.
 
-### The big sweep
+## Taste
 
-Omarchy 4.6 already themes Qt apps and icons itself. These plugins pick up the
-places it still leaves on their defaults.
+Anchored on in-game samples, then tuned so filled accents don’t eat labels.
+If they feel loud or wrong for you, fork and retune `colors.toml` without
+guilt. (Console colors live in
+[OmaVT](https://github.com/AlxWolfenstein97/omavt), not this theme.)
 
-| Plugin | What it themes |
-|--------|----------------|
-| **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK3 / GTK4 / libadwaita apps (Qt is Omarchy's own) |
-| **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio |
-| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Mouse pointer (the login screen keeps Omarchy’s own) |
-| **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud colors, live in game |
-| **[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice)** | LibreOffice's page: paper, text, links and marks |
-| **[OmaVT](https://github.com/AlxWolfenstein97/omavt)** | Virtual console / TTY palette |
-| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | Limine boot menu colors (Limine installs only) |
+## Good to know
 
-**Boom-in: one paste.** `--enable --yes` skips the per-plugin prompts, then
-arm-all arms everything that's installed. Leave out any `plugin add` line you
-don't want. Sudo may ask once.
+- **The lock screen is Omarchy's own.** On Omarchy 4.0 to 4.5 these themes had
+  their own unlock pictures. Omarchy 4.6 retired theme unlock screens: it now
+  shows the Omarchy logo in your theme's colors. If an old unlock picture still
+  shows up, update Omarchy itself and it goes away.
+
+## More themes like this
+
+[Counter-Strike](https://github.com/AlxWolfenstein97/omarchy-counter-strike-theme), [Cyber Shadow](https://github.com/AlxWolfenstein97/omarchy-cyber-shadow-theme), [Doom 2016](https://github.com/AlxWolfenstein97/omarchy-doom-2016-theme), [Doom Eternal](https://github.com/AlxWolfenstein97/omarchy-doom-eternal-theme), [C.A.G.E.D.](https://github.com/AlxWolfenstein97/omarchy-half-life-caged-theme), [HEV Suit](https://github.com/AlxWolfenstein97/omarchy-hev-suit-theme), [Killer Instinct](https://github.com/AlxWolfenstein97/omarchy-killer-instinct-theme), [Metal Gear Rising](https://github.com/AlxWolfenstein97/omarchy-metal-gear-rising-theme), [Noctalia](https://github.com/AlxWolfenstein97/omarchy-noctalia-theme), [Operation Galuga](https://github.com/AlxWolfenstein97/omarchy-operation-galuga-theme), [The Stanley Parable: Ultra Deluxe](https://github.com/AlxWolfenstein97/omarchy-stanley-parable-theme), [Street Fighter 6](https://github.com/AlxWolfenstein97/omarchy-street-fighter-6-theme), [Terminator 2D: NO FATE](https://github.com/AlxWolfenstein97/omarchy-terminator-2d-no-fate-theme), [Ultra Street Fighter IV](https://github.com/AlxWolfenstein97/omarchy-ultra-street-fighter-iv-theme).
+
+<details>
+<summary><strong>How it's made</strong> (for theme reviewers and the curious)</summary>
+
+### What's in the pack
+
+| File | What it's for |
+|------|---------------|
+| `colors.toml` | The palette: the theme itself |
+| `keyboard.rgb` | Keyboard backlight color |
+| `backgrounds/` | Wallpapers |
+| `backgrounds/intros/` | One intro clip per wallpaper, named after it (all but the wordmark) |
+| `backgrounds/loops/` | The looping clip for the first wallpaper |
+| `preview.png` | The picture in Omarchy's theme picker |
+| `icon.txt` / `logo.txt`, `about.txt` / `screensaver.txt` | About and screensaver text art |
+| `icon.png` / `logo.png` | The same marks as pictures |
+
+The theme is files only: no scripts, hooks or anything that runs. Omarchy
+generates every app's colors from `colors.toml`.
+
+### Installing by hand
+
+`omarchy theme install` clones the repo into
+`~/.config/omarchy/themes/asphalt-legends` and switches to it. To do the same by hand:
 
 ```bash
-omarchy plugin add https://github.com/AlxWolfenstein97/chroma.git --enable --yes
-omarchy plugin add https://github.com/AlxWolfenstein97/omaobs.git --enable --yes
-omarchy plugin add https://github.com/AlxWolfenstein97/omacursor.git --enable --yes
-omarchy plugin add https://github.com/AlxWolfenstein97/omahud.git --enable --yes
-omarchy plugin add https://github.com/AlxWolfenstein97/omaoffice.git --enable --yes
-omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
-# Limine installs only: older installs, BIOS machines, Intel Macs and some
-# installs alongside Windows (`omarchy boot backend` tells you). A new UEFI
-# install usually boots systemd-boot, which has no menu colors to theme:
-# omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
-~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
+git clone https://github.com/AlxWolfenstein97/omarchy-asphalt-legends-theme.git ~/.config/omarchy/themes/asphalt-legends
+omarchy theme set "Asphalt Legends"
 ```
 
-**Boom-out: one paste.** Tears down every installed family plugin and drops
-only the packages they recorded pulling.
+Intros live in `backgrounds/intros/<wallpaper-stem>.mp4`. Omarchy 4.5 plays
+them on a theme switch, and 4.6 also when you change wallpaper within the
+theme. Loops in `backgrounds/loops/` are a 4.6 option.
 
-```bash
-~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/wipe-all-family.sh
-```
-
-**Piece-meal:** each plugin's README has its own install and uninstall.
-
-### Browser
-
-- **[OmaWeb](https://github.com/AlxWolfenstein97/omaweb)**: reshapes the
-  official Catppuccin userstyles bundle to the active theme and paints it with
-  a small extension of its own. Theme switches repaint open tabs live. Works in
-  Google Chrome, Chromium, Brave and Edge. Install steps are on its README.
-
-### Shell
-
-- **[OmaMenu](https://github.com/AlxWolfenstein97/omamenu)**: the stock menu,
-  with highlighted rows that scroll far enough to read.
-
-### Already solved elsewhere (gladly)
-
-- **[Omacord](https://github.com/ASwenia/omacord)**: Vesktop / Vencord Discord
-  follows Omarchy themes live, so chat matches the rest of the desktop. No
-  theme carousel or mockup picker: it **syncs**, and that's the right call.
-  Chat mockups are content-shaped anyway: you censor half the shot and still
-  aren't showing a true layout. I didn't have to extend the whole theming
-  system for chat myself.
-- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)**: the Steam client
-  follows Omarchy themes live, so your game library matches the rest of the desktop.
-- **[OMCP](https://github.com/btsouth/omarchy-omcp)**: MCP desktop bridge. It lets
-  an AI agent switch themes, arrange windows and take screenshots, which is how
-  these themes get checked and shot.
-
-Browse more on the [Omarchy Plugins](https://plugins.omarchy.org/) site.
-
-**Honest stop-line:** these extenders only chase places that accept color data
-(or an established port to lean on). By now that covers nearly everything;
-whatever is left with its own paint engine and no color input stays as it is
-on purpose. Unthemed beats a half-assed chase.
-
-## Closer than we started
+### Closer than we started
 
 Refine pass (2026-10): sample the live UI, then split loud outline chrome from
 the main `accent` fill so selections / highlights stay readable at a glance.
@@ -246,7 +230,7 @@ the main `accent` fill so selections / highlights stay readable at a glance.
    `#D000FF` (old brand note `#C800FE`; logo “LEGENDS” stays softer on the
    wordmark). Preview check: Omarchy/Adwaita pointer on top of the in-game
    cursor — same hue, different shape. That hex stays on `magenta`,
-   `keyboard.rgb`, lock `border-active`, and the first stop of the Hyprland
+   `keyboard.rgb` and the first stop of the Hyprland
    dual border — outlines / LEDs, not the main filled accent slot.
 2. **Main `accent`** — Pasting pure `#D000FF` into `accent` is too loud on
    every filled highlight across the desktop (menus, selections, Disks
@@ -264,12 +248,7 @@ the main `accent` fill so selections / highlights stay readable at a glance.
    in-game loading screen, no player-ID / ratings chrome). Coastal ram stays
    as `#4`. Freecam race shots skipped — Asphalt watermarks the freecam view.
 
-## Taste
-
-Anchored on in-game samples, then tuned so filled accents don’t eat labels.
-If they feel loud or wrong for you, fork and retune `colors.toml` without
-guilt. (Console colors live in
-[OmaVT](https://github.com/AlxWolfenstein97/omavt), not this theme.)
+</details>
 
 ## Credits / legal-ish
 
