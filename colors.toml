@@ -6,7 +6,7 @@ mode = "dark"
 # on filled highlights; not a 1:1 cursor paste into every accent surface.
 # Sampled from in-game settings UI + cursor (2026-10-02); mid-ground tune.
 accent = "#9246FF"
-selection = "#2A1450"
+selection = "#3D1D75"
 muted = "#6E5A9A"
 
 background = "#14081F"
@@ -37,3 +37,4 @@ bright_green = "#9AFFC8"
 bright_cyan = "#80F8FF"
 bright_blue = "#A0B8FF"
 bright_magenta = "#E070FF"
+icon_mark = "#40F0FF"
