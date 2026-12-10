@@ -132,7 +132,7 @@ extenders, not theme baggage: the theme works without them, and they work with
 every theme, not just this one.
 
 They don't depend on each other. Pick what you want, or run the whole
-inch-a-lada if you want the desktop to feel like yours.
+enchilada if you want the desktop to feel like yours.
 
 ### Why these even exist
 
@@ -232,9 +232,9 @@ only the packages they recorded pulling.
 Browse more on the [Omarchy Plugins](https://plugins.omarchy.org/) site.
 
 **Honest stop-line:** these extenders only chase places that accept color data
-(or a clean conversion). Surfaces with their own paint engine and no color
-input, like mpv's on-screen controls or Goverlay's window, stay as they are on
-purpose; Chroma's README keeps the list. Unthemed beats a half-assed chase.
+(or an established port to lean on). By now that covers nearly everything;
+whatever is left with its own paint engine and no color input stays as it is
+on purpose. Unthemed beats a half-assed chase.
 
 ## Closer than we started
 
