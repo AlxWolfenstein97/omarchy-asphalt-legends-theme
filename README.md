@@ -23,7 +23,7 @@ pulled and why `accent` is not a 1:1 cursor paste.
 
 ## Install
 
-It's in Omarchy's [theme gallery](https://omarchy.org/themes/). Open the Omarchy menu (`Super + Alt + Space`), pick **Install > Style >
+It's in Omarchy's [theme gallery](https://omarchy.org/themes/). Open the Omarchy menu, pick **Install > Style >
 Theme** and paste this address:
 
 ```
