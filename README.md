@@ -231,6 +231,11 @@ full wipe: `…/<plugin>/uninstall.sh --yes`.
   censor half the shot and still aren’t showing a true layout. I did not have
   to extend the whole theming system for chat myself:  
   `omarchy plugin add https://github.com/ASwenia/omacord --enable`
+- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)** — the Steam
+  client follows Omarchy themes live, through Millennium. Install
+  Millennium first (`yay -S millennium`), then pick **Omarchy** once under
+  Millennium → Themes:  
+  `omarchy plugin add https://github.com/Lik1ch/omarchy-steam-theme-sync --enable`
 
 ### Agent / desktop bridge
 
