@@ -229,11 +229,9 @@ full wipe: `…/<plugin>/uninstall.sh --yes`.
   follows Omarchy themes live. No theme carousel / mockup picker: it **syncs**,
   and that’s the right call. Chat mockups are content-shaped anyway — you
   censor half the shot and still aren’t showing a true layout. I did not have
-  to extend the whole theming system for chat myself:  
-  `omarchy plugin add https://github.com/ASwenia/omacord --enable`
+  to extend the whole theming system for chat myself.
 - **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)** — the Steam client
-  follows Omarchy themes live:  
-  `omarchy plugin add https://github.com/Lik1ch/omarchy-steam-theme-sync --enable`
+  follows Omarchy themes live, so your game library matches the rest of the desktop.
 
 ### Agent / desktop bridge
 
