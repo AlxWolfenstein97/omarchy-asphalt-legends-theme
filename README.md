@@ -149,9 +149,9 @@ exactly what made me look back at how I’d done things on **Archinstall +
 Hyprland + [Noctalia](https://github.com/noctalia-dev/noctalia-shell) 4.x**.
 Omarchy 3.x (and even 4.x before you count the shell) only goes so far on
 purpose; fair enough. After seeing a theme sit this cleanly on stock Omarchy, I
-wanted to extend that system with some care: standards for when to stop, traps
-learned the hard way, and something that could go further than the one-palette
-manual rice I’d had on Noctalia — while still working across **every**
+wanted to extend that system until there was no reason left for gray: some
+care, traps learned the hard way, and something that could go further than the
+one-palette manual rice I’d had on Noctalia — while still working across **every**
 `colors.toml` theme. That also makes it more worth doing *more* themes (mine or
 anyone else’s who finds these): the desktop can follow the palette farther
 without each theme shipping a private stack. Build one good theme, build good
