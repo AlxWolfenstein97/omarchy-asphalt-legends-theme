@@ -134,30 +134,13 @@ or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog)
 
 ### Why the plugins exist
 
-Asphalt Legends landed well *inside* Omarchy’s usual theming system — which is
-exactly what made me look back at how I’d done things on **Archinstall +
-Hyprland + [Noctalia](https://github.com/noctalia-dev/noctalia-shell) 4.x**.
-Omarchy 3.x (and even 4.x before you count the shell) only goes so far on
-purpose; fair enough. After seeing a theme sit this cleanly on stock Omarchy, I
-wanted to extend that system until there was no reason left for gray: some
-care, traps learned the hard way, and something that could go further than the
-one-palette manual rice I’d had on Noctalia — while still working across **every**
-`colors.toml` theme. That also makes it more worth doing *more* themes (mine or
-anyone else’s who finds these): the desktop can follow the palette farther
-without each theme shipping a private stack. Build one good theme, build good
-extenders, build more good themes that work as a base *and* with the
-extenders — then circle back. Not an accident.
+This theme is where they started. Asphalt Legends sat so cleanly inside
+Omarchy's own theming that I wanted the rest of the desktop to follow it too,
+without the one-palette manual setup I'd had on Noctalia, and for every
+theme, not just this one. They do double duty: on Omarchy's Catppuccin themes
+they give you Catppuccin across the whole system, and on any other theme,
+this one included, they follow that. [Chroma's README](https://github.com/AlxWolfenstein97/chroma#why-these-plugins-exist-no-reason-left-for-gray) tells the whole story.
 
-The [plugin marketplace](https://plugins.omarchy.org/) feels a bit like a game
-workshop — except you’re not modding a game, you’re modding the *system*. A few
-of those “just a few things” DHH talked about, until they add up. I figured
-someone else would be first to fill some of
-these gaps; contributing this kind of thing is still fun, and it gave me a
-reason to try themes and plugins with AI, and to learn what “they run
-unsandboxed code” actually means by the time we were touching bootloader
-colors — you *can* touch everything. That’s how you get thousands of plugins
-in a month: AI and a powerful shell. I picked up a thing or five for whatever
-Arch (or car) experiment comes next, if ever.
 
 </details>
 
