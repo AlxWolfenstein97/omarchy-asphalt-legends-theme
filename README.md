@@ -2,9 +2,8 @@
 
 Remember the races? The hyprdrive? TouchDrive, even? Maybe not so much the
 microtransactions. What if your desktop felt like you’re quirk-screwing and
-nitro-boosting through that neon-drenched night pack — in-game violet chrome
-(`#D000FF` cursor on borders / keyboard, brand `#9246FF` as main `accent`),
-cyan nitro streaks, purple-black asphalt under the wheels — instead of another
+nitro-boosting through that neon-drenched night pack — violet chrome, cyan
+nitro streaks, purple-black asphalt under the wheels — instead of another
 flat dark mode that could belong to anyone? Hyprland’s active border runs the
 same dual-accent trick as HEV, Galuga, CS, Cyber Shadow, Doom 2016, Eternal,
 Caged, KI, Rising, Stanley, SF6, T2D & USFIV: **violet → cyan** at 45°.
@@ -12,8 +11,8 @@ Caged, KI, Rising, Stanley, SF6, T2D & USFIV: **violet → cyan** at 45°.
 Neon night-pack theme for [Omarchy](https://omarchy.org/). Inspired by the look
 of *Asphalt Legends* — **not affiliated with Gameloft** (see
 [Credits](#credits--legal-ish) below). See
-[Closer than we started](#closer-than-we-started) for how the hexes were
-pulled and why `accent` is not a 1:1 cursor paste.
+[Closer than we started](#closer-than-we-started) for how the colors were
+pulled from the game.
 
 <p align="center">
   <img src="logo.png" alt="Asphalt Legends wordmark used for README / branding" width="520" />
@@ -151,9 +150,8 @@ extenders — then circle back. Not an accident.
 
 The [plugin marketplace](https://plugins.omarchy.org/) feels a bit like a game
 workshop — except you’re not modding a game, you’re modding the *system*. A few
-of those “just a few things” DHH talked about, until they add up. These
-extenders should be on the plugins place soon if they’re not already by the time
-most people see this. I figured someone else would be first to fill some of
+of those “just a few things” DHH talked about, until they add up. I figured
+someone else would be first to fill some of
 these gaps; contributing this kind of thing is still fun, and it gave me a
 reason to try themes and plugins with AI, and to learn what “they run
 unsandboxed code” actually means by the time we were touching bootloader
