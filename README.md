@@ -123,9 +123,6 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 
 Each plugin's README covers installing and removing it on its own.
 
-Someone else's plugin, gladly:
-
-
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
 
