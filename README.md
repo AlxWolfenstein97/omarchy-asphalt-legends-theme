@@ -46,11 +46,11 @@ Coming back to it later? Pick **Asphalt Legends** in **Appearance > Theme**.
 **Appearance > Background**, or `omarchy theme bg next`.
 
 Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and drifts into place. The first one also has a slow
-loop. I'm mostly blind, so they look
-cool to me, but a well-sighted person might fairly call them trash. If that's
-you: swap in your own, or turn intros off with
-`omarchy theme bg intro disable`.
+brightens in from dark and settles into place. The first one also has a calm
+loop, where the picture stays still and light runs along the neon.
+I'm mostly blind, so they look cool to me, but a well-sighted person might
+fairly call them trash. If that's you: swap in your own, or turn intros off
+with `omarchy theme bg intro disable`.
 
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
@@ -125,9 +125,6 @@ Each plugin's README covers installing and removing it on its own.
 
 Someone else's plugin, gladly:
 
-- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
-  that lets an AI agent switch themes, arrange windows and take screenshots,
-  which is how this theme gets checked and shot.
 
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
@@ -224,31 +221,31 @@ battery, with animations off, or in a virtual machine).
 
 ### Closer than we started
 
-Refine pass (2026-10): sample the live UI, then split loud outline chrome from
-the main `accent` fill so selections / highlights stay readable at a glance.
+The first version was guessed from store pictures. I was playing the game,
+and it was nowhere near. So the colors were measured again, on the game's own
+screens:
 
-1. **Cursor-literal punch** — Settings + account-linking screenshots with the
-   in-game mouse cursor visible. Dominant neon pixel cluster lands on
-   `#D000FF` (old brand note `#C800FE`; logo “LEGENDS” stays softer on the
-   wordmark). Preview check: Omarchy/Adwaita pointer on top of the in-game
-   cursor — same hue, different shape. That hex stays on `magenta`,
-   `keyboard.rgb` and the first stop of the Hyprland
-   dual border — outlines / LEDs, not the main filled accent slot.
-2. **Main `accent`** — Pasting pure `#D000FF` into `accent` is too loud on
-   every filled highlight across the desktop (menus, selections, Disks
-   partitions, … — works if you squint, fails at a glance). `accent` is
-   therefore brand violet `#9246FF` (post-Unite main) — same family as the
-   cursor, closer than the old pink `#FF52B0`, not a literal pixel paste into
-   the primary accent.
-3. **UI void** — Dark purple menu backgrounds (~`#180A2C`) and header bar
-   (~`#502094`) nudge `background` / `lighter_background` /
-   `hyprland_inactive_border`. Shop yellow `#FFD400` updates `yellow`.
-4. **Cyan nitro** — Keep electric `#40F0FF` as the second border stop (light
-   trails / neon pack), not the flatter currency-token azure.
-5. **Walls** — Empty Brooklyn POV wall swapped for Gameloft’s clean loading
-   **key art** (`backgrounds/3-bridge-keyart.jpg`, same composition as the
-   in-game loading screen, no player-ID / ratings chrome). Coastal ram stays
-   as `#4`. Freecam race shots skipped — Asphalt watermarks the freecam view.
+| Color | Where it's from |
+|-------|-----------------|
+| `accent` `#9246FF` | The violet of the logo, which measures `#9245FE` |
+| `magenta` `#D000FF` | The neon of the in-game mouse cursor. Also the first border color and the keyboard light, but too loud to fill whole menu rows |
+| `yellow` `#FEC928` | The nitro bar and the shop buttons (`#FEC402` to `#FEE912`) |
+| `cyan` `#40F0FF` | Light trails in the night-pack art; the second border color |
+| `background` `#1B132A` | The dark purple behind the menus, darkened for reading |
+
+The rest is tuned to sit with those and stay readable.
+
+### The clips and wallpapers
+
+No health bars, scores or menus in any wallpaper: that's the rule for this
+whole series. The first one is cropped from the
+game's wide banner art, the bridge is Gameloft's loading-screen art, and the
+others are store screenshots.
+
+A small script of mine renders the clips. An intro ends on the exact
+wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
+too. In the loop the picture itself never moves, only light does. Omarchy's own
+Catppuccin clips set the bar for calm.
 
 </details>
 
@@ -262,8 +259,8 @@ the main `accent` fill so selections / highlights stay readable at a glance.
   supplies `logo.png` / branding assets.
 - Loading key art wall from the official site CDN
   (`Banner_Key_Art_Shadow` on `asphalt9.assets.gameloft.com`).
-- Palette refine sampled from local in-game Settings / Gameloft Connect UI
-  screenshots (cursor + chrome), not from a third-party theme pack.
+- Colors measured on my own screenshots, and on official and player screenshots
+  from Steam. None of the player screenshots ship with the theme.
 - If Gameloft hates this existing, they can say so and I’ll deal with the repo
   accordingly.
 - Theming extenders grew out of time on Archinstall + Hyprland +
