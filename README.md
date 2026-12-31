@@ -53,6 +53,7 @@ Coming back to it later? Pick **Asphalt Legends** in **Appearance > Theme**.
 | 3 | Cars flying over the bridge |
 | 4 | Ramming a police car by the coast |
 | 5 | Sprint through Tokyo |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark as a neon sign over a wet road |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: nitro streaks race
